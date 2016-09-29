@@ -34,4 +34,3 @@
  * #/checkout => place order page
 
 ###Others
- * SystemJS intergration
