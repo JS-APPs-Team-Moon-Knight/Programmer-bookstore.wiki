@@ -31,6 +31,7 @@
  * #/products/:id => product info by id
  * #/products/:category => products by category name
  * #/search/:productName => search by product name
+ * #/checkout => place order page
 
 ###Others
  * SystemJS intergration
