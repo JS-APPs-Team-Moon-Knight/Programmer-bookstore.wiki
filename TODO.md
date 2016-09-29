@@ -18,6 +18,7 @@
 * login 
 * logout 
 * get and set user-specific data(cart, user info etc.) 
+* send orders
 * admin panel? - add/remove products, manage orders
  1.  Product controller 
 * display products by category, price, etc., 
